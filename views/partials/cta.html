@@ -1,0 +1,61 @@
+<section id="access" class="py-32 px-6 md:px-12 bg-bark text-inverse-on-surface">
+  <div class="max-w-[1440px] mx-auto">
+    <div class="grid lg:grid-cols-2 gap-24 items-center">
+      <div class="reveal">
+        <p class="font-mono-label text-[10px] uppercase tracking-[0.3em] text-moonlit/40 mb-6">Early Access</p>
+        <h2 class="font-serif-headline text-5xl md:text-6xl mb-8 text-moonlit leading-tight">
+          Your firm's memory<br>starts <em class="text-amber">here.</em>
+        </h2>
+        <p class="font-body text-xl opacity-70 mb-12 leading-relaxed">
+          We're onboarding a founding cohort of 10 tax professionals, law firms, and hospitality operators. Founding partners shape the roadmap and lock in launch pricing.
+        </p>
+        <div class="space-y-5">
+          <div class="flex items-start gap-4">
+            <span class="material-symbols-outlined text-amber text-xl mt-0.5" style="font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 20">check_circle</span>
+            <p class="font-mono-label text-[10px] uppercase tracking-widest text-moonlit/60">No data retained for model training — your context stays yours</p>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="material-symbols-outlined text-amber text-xl mt-0.5" style="font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 20">check_circle</span>
+            <p class="font-mono-label text-[10px] uppercase tracking-widest text-moonlit/60">Human verification required before any strategy ships</p>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="material-symbols-outlined text-amber text-xl mt-0.5" style="font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 20">check_circle</span>
+            <p class="font-mono-label text-[10px] uppercase tracking-widest text-moonlit/60">Onboarded in under 24 hours — no migration or IT required</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white/4 p-12 border border-white/8 reveal reveal-d2">
+        <p class="font-mono-label text-[10px] uppercase tracking-[0.3em] text-moonlit/40 mb-8">Apply for Early Access</p>
+        <form id="lead-form" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="font-mono-label text-[9px] uppercase tracking-widest mb-2 block text-moonlit/40">Full Name</label>
+              <input id="lead-name" class="w-full bg-white/5 border border-white/10 focus:border-amber/50 focus:outline-none py-3.5 px-4 font-body text-base text-moonlit placeholder-moonlit/20 transition-colors" placeholder="Jane Harrington" type="text"/>
+            </div>
+            <div>
+              <label class="font-mono-label text-[9px] uppercase tracking-widest mb-2 block text-moonlit/40">Work Email</label>
+              <input id="lead-email" class="w-full bg-white/5 border border-white/10 focus:border-amber/50 focus:outline-none py-3.5 px-4 font-body text-base text-moonlit placeholder-moonlit/20 transition-colors" placeholder="jane@firm.com" type="email"/>
+            </div>
+          </div>
+          <div>
+            <label class="font-mono-label text-[9px] uppercase tracking-widest mb-2 block text-moonlit/40">Firm Name</label>
+            <input id="lead-firm" class="w-full bg-white/5 border border-white/10 focus:border-amber/50 focus:outline-none py-3.5 px-4 font-body text-base text-moonlit placeholder-moonlit/20 transition-colors" placeholder="Harrington &amp; Associates CPA" type="text"/>
+          </div>
+          <div>
+            <label class="font-mono-label text-[9px] uppercase tracking-widest mb-2 block text-moonlit/40">Industry</label>
+            <select id="lead-industry" class="w-full bg-bark border border-white/10 focus:border-amber/50 focus:outline-none py-3.5 px-4 font-body text-base text-moonlit/80 appearance-none cursor-pointer transition-colors">
+              <option>Tax / CPA Firm</option>
+              <option>Law Firm</option>
+              <option>Vacation Rental / Hospitality</option>
+              <option>Other Professional Services</option>
+            </select>
+          </div>
+          <button id="submit-btn" type="submit" class="w-full bg-amber text-void font-mono-label uppercase tracking-widest py-5 hover:bg-amber-lt transition-all text-sm font-bold mt-2">
+            Request Access &#10022;
+          </button>
+        </form>
+        <div id="form-result" class="hidden mt-4 p-4 font-mono-label text-[10px] uppercase tracking-widest text-center"></div>
+      </div>
+    </div>
+  </div>
+</section>
