@@ -3,8 +3,9 @@ body{font-family:'Crimson Pro',serif;background-color:#f9faf7;color:#191c1b}
 .font-serif-headline{font-family:'Playfair Display',serif}
 .font-mono-label{font-family:'Space Mono',monospace}
 .glass-nav{background-color:rgba(249,250,247,.88);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
-.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal{opacity:1}
+.js-loaded .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.js-loaded .reveal.visible{opacity:1;transform:translateY(0)}
 .reveal-d1{transition-delay:.1s}.reveal-d2{transition-delay:.2s}.reveal-d3{transition-delay:.3s}
 /* extraction field animation */
 @keyframes fieldSlide{from{opacity:0;transform:translateX(8px)}to{opacity:1;transform:translateX(0)}}

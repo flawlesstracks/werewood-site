@@ -1,3 +1,5 @@
+document.documentElement.classList.add('js-loaded');
+
 const reveals = document.querySelectorAll('.reveal');
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(e => {
